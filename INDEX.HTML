@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Configuración de caracteres para admitir acentos y ñ -->
+    <meta charset="UTF-8">
+
+    <!-- Permite adaptar la página a celulares y computadoras -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Validador de Cédula Dominicana</title>
+
+    <!-- Conexión con el archivo de estilos CSS -->
+    <link rel="stylesheet" href="ESTILOS.css">
+</head>
+
+<body>
+
+    <!-- Contenedor principal de la aplicación -->
+    <main class="container">
+
+        <!-- Bandera de República Dominicana -->
+        <div class="icono">🇩🇴</div>
+
+        <!-- Título principal -->
+        <h1>Validador de Cédula</h1>
+
+        <!-- Descripción del sistema -->
+        <p class="descripcion">
+            República Dominicana
+        </p>
+
+        <!-- Línea decorativa -->
+        <div class="linea"></div>
+
+        <!-- Etiqueta del campo de entrada -->
+        <label for="cedula">
+            Número de cédula
+        </label>
+
+        <!-- Campo donde el usuario introduce los 11 dígitos -->
+        <input
+            type="text"
+            id="cedula"
+            placeholder="000-0000000-0"
+            maxlength="13"
+            inputmode="numeric"
+            autocomplete="off"
+        >
+
+        <!-- Instrucción para el usuario -->
+        <p class="ayuda">
+            Introduce los 11 dígitos de tu cédula.
+        </p>
+
+        <!-- Botón que ejecuta la validación -->
+        <button id="validar">
+            Validar cédula
+        </button>
+
+        <!-- Botón para limpiar el campo y el resultado -->
+        <button id="limpiar" class="limpiar">
+            Limpiar
+        </button>
+
+        <!-- Aquí se muestra el resultado de la validación -->
+        <div id="resultado" aria-live="polite"></div>
+
+        <!-- Sección que explica brevemente el funcionamiento -->
+        <div class="informacion">
+
+            <h3>¿Cómo funciona?</h3>
+
+            <p>
+                Este sistema utiliza el algoritmo
+                módulo 10 (Luhn) para comprobar
+                el dígito verificador de la cédula.
+            </p>
+
+        </div>
+
+        <!-- Pie de página -->
+        <footer>
+            Proyecto académico - Programación Web
+        </footer>
+
+    </main>
+
+    <!-- Conexión con el archivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
